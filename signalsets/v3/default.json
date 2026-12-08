@@ -177,7 +177,7 @@
   ]},
 { "hdr": "743", "cmd": {"22": "0207"}, "freq": 30, "dbgfilter": { "to": 2017, "years": [2019, 2020, 2021, 2022], "from": 2026 },
   "signals": [
-    {"id": "SCENIC_E_ODO_KM", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer"}
+    {"id": "SCENIC_E_ODO_KM", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "743", "rax": "763", "cmd": {"22": "0104"}, "freq": 30, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
