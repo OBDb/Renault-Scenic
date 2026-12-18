@@ -1,6 +1,11 @@
 command_id: DADB.DB.229005
 test_cases:
 - expected_values:
+    SCENIC_HV_V: 361.8
+  response: |-
+    18DAF1DB056290021445
+    18DAF1DB056290050E22
+- expected_values:
     SCENIC_HV_V: 368.4
   response: |-
     18DAF1DB056290021727
