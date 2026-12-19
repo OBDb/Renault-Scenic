@@ -11,8 +11,8 @@ test_cases:
     18DAF1DB056290021727
     18DAF1DB056290050E64
 - expected_values:
-    SCENIC_HV_V: 324.3
-  response: 18DAF1DB056290050CAB
+    SCENIC_HV_V: 320
+  response: 18DAF1DB056290050C80
 - expected_values:
     SCENIC_HV_V: 332.7
   response: 18DAF1DB056290050CFF
