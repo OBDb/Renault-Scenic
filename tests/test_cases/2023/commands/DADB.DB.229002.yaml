@@ -10,8 +10,8 @@ test_cases:
     SCENIC_SOC: 56.32
   response: 18DAF1DB056290021600
 - expected_values:
-    SCENIC_SOC: 97.36
-  response: 18DAF1DB056290022608
+    SCENIC_SOC: 97.3
+  response: 18DAF1DB056290022602
 - expected_values:
     SCENIC_SOC: 19.72
   response: |-
