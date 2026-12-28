@@ -418,7 +418,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2004"}, "freq": 1, "filter": { "to": 2023 },
   "signals": [
-    {"id": "SCENIC_ENGINE_TORQUE", "path": "Engine", "fmt": { "len": 16, "max": 1647.96875, "min": -400, "div": 32, "add": -400, "unit": "newtonMeters" }, "name": "Engine torque"}
+    {"id": "SCENIC_ENGINE_TORQUE", "path": "Engine", "fmt": { "len": 16, "max": 1647.9688, "min": -400, "div": 32, "add": -400, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2005"}, "freq": 1, "filter": { "to": 2023 },
   "signals": [
@@ -486,7 +486,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "202E"}, "freq": 1, "filter": { "to": 2023 },
   "signals": [
-    {"id": "SCENIC_ACCEL_POS", "path": "Movement", "fmt": { "len": 16, "max": 81.91875, "div": 800, "unit": "percent" }, "name": "Accelerator pedal position"}
+    {"id": "SCENIC_ACCEL_POS", "path": "Movement", "fmt": { "len": 16, "max": 81.9188, "div": 800, "unit": "percent" }, "name": "Accelerator pedal position"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2030"}, "freq": 1, "filter": { "to": 2023 },
   "signals": [
@@ -534,11 +534,11 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "209A"}, "freq": 1, "filter": { "to": 2023 },
   "signals": [
-    {"id": "SCENIC_IDLE_ADAPT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.96875, "min": -1024, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Idle adaptive correction"}
+    {"id": "SCENIC_IDLE_ADAPT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.9688, "min": -1024, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Idle adaptive correction"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "210E"}, "freq": 1, "filter": { "to": 2023 },
   "signals": [
-    {"id": "SCENIC_ENGINE_ROT_COUNT", "path": "Engine", "fmt": { "len": 32, "max": 4294.967295, "div": 1000000, "unit": "scalar" }, "name": "Engine rotation count"}
+    {"id": "SCENIC_ENGINE_ROT_COUNT", "path": "Engine", "fmt": { "len": 32, "max": 4294.9673, "div": 1000000, "unit": "scalar" }, "name": "Engine rotation count"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2161"}, "freq": 1, "filter": { "to": 2023 },
   "signals": [
@@ -562,7 +562,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2246"}, "freq": 1, "filter": { "to": 2023 },
   "signals": [
-    {"id": "SCENIC_IDLE_REG_INT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.96875, "min": -1024, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Idle regulation integral correction"}
+    {"id": "SCENIC_IDLE_REG_INT_CORR", "path": "Engine", "fmt": { "len": 16, "max": 1023.9688, "min": -1024, "div": 32, "sign": true, "unit": "newtonMeters" }, "name": "Idle regulation integral correction"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2401"}, "freq": 1, "filter": { "to": 2023 },
   "signals": [
@@ -682,15 +682,15 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "FD81"}, "freq": 1, "filter": { "to": 2023 },
   "signals": [
-    {"id": "SCENIC_MANIFOLD_P_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.99975, "div": 4096, "unit": "volts" }, "name": "Manifold pressure sensor voltage"}
+    {"id": "SCENIC_MANIFOLD_P_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.9998, "div": 4096, "unit": "volts" }, "name": "Manifold pressure sensor voltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "FD83"}, "freq": 1, "filter": { "to": 2023 },
   "signals": [
-    {"id": "SCENIC_AIR_INLET_T_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.99975, "div": 4096, "unit": "volts" }, "name": "Air inlet temperature sensor voltage"}
+    {"id": "SCENIC_AIR_INLET_T_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.9998, "div": 4096, "unit": "volts" }, "name": "Air inlet temperature sensor voltage"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "FD8B"}, "freq": 1, "filter": { "to": 2023 },
   "signals": [
-    {"id": "SCENIC_COOLANT_T_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.99975, "div": 4096, "unit": "volts" }, "name": "Coolant temperature sensor voltage"}
+    {"id": "SCENIC_COOLANT_T_SNS_V", "path": "Engine", "fmt": { "len": 16, "max": 15.9998, "div": 4096, "unit": "volts" }, "name": "Coolant temperature sensor voltage"}
   ]},
 { "hdr": "DADA", "rax": "DA", "cmd": {"22": "3042"}, "freq": 5, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
@@ -1273,15 +1273,15 @@
   ]},
 { "hdr": "DADB", "rax": "DB", "cmd": {"22": "9243"}, "freq": 60, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
-    {"id": "SCENIC_E_CHG", "path": "Battery", "fmt": { "len": 32, "max": 4294967.2949999999, "div": 1000, "unit": "kilowattHours" }, "name": "Energy charged, total"}
+    {"id": "SCENIC_E_CHG", "path": "Battery", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "kilowattHours" }, "name": "Energy charged, total"}
   ]},
 { "hdr": "DADB", "rax": "DB", "cmd": {"22": "9245"}, "freq": 60, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
-    {"id": "SCENIC_E_DISCHG", "path": "Battery", "fmt": { "len": 32, "max": 4294967.2949999999, "div": 1000, "unit": "kilowattHours" }, "name": "Energy discharged, total"}
+    {"id": "SCENIC_E_DISCHG", "path": "Battery", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "kilowattHours" }, "name": "Energy discharged, total"}
   ]},
 { "hdr": "DADB", "rax": "DB", "cmd": {"22": "9247"}, "freq": 60, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
-    {"id": "SCENIC_E_REGEN", "path": "Battery", "fmt": { "len": 32, "max": 4294967.2949999999, "div": 1000, "unit": "kilowattHours" }, "name": "Energy regenerated, total"}
+    {"id": "SCENIC_E_REGEN", "path": "Battery", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "kilowattHours" }, "name": "Energy regenerated, total"}
   ]},
 { "hdr": "DADB", "rax": "DB", "fcm1": true, "dbg": true, "cmd": {"22": "925A"}, "freq": 1,
   "signals": [
